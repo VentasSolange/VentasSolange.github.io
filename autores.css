@@ -1,0 +1,109 @@
+:root {
+    --primario: #6e24a0; 
+    --acentos: #c5a059;  
+    --texto-claro: #f8f9fa;
+    --blanco: #ffffff;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    color: #333;
+}
+
+.main-header {
+    background-color: var(--primario);
+    color: var(--blanco);
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 5px solid var(--acentos);
+}
+
+.main-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Contenedor de las tarjetas */
+.autores-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Tarjeta Individual */
+.autor-card {
+    background-color: var(--blanco);
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease;
+    text-align: center;
+    border: 1px solid var(--acentos);
+}
+
+.autor-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Foto del autor */
+.foto-container {
+    background-color: var(--primario);
+    padding: 30px 0;
+}
+
+.foto-container img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid var(--acentos);
+    object-fit: cover;
+}
+
+/* Info del autor */
+.autor-info {
+    padding: 20px;
+}
+
+.autor-info h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--primario);
+    margin-bottom: 5px;
+}
+
+.rol {
+    color: var(--acentos);
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.bio {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Botón Volver */
+.btn-volver {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: var(--primario);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: background 0.3s;
+}
+
+.btn-volver:hover {
+    background-color: #521b7a;
+}
